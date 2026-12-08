@@ -1,0 +1,6 @@
+streamlit
+pypdf
+pillow
+scikit-learn
+google-genai
+python-dotenv
